@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2129-capitalize-the-title](https://github.com/amol112225/leetcode/tree/master/2129-capitalize-the-title) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/amol112225/leetcode/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/amol112225/leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2299-strong-password-checker-ii](https://github.com/amol112225/leetcode/tree/master/2299-strong-password-checker-ii) |
 | [2409-count-days-spent-together](https://github.com/amol112225/leetcode/tree/master/2409-count-days-spent-together) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/amol112225/leetcode/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/amol112225/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
