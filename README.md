@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/amol112225/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/amol112225/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/amol112225/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/amol112225/leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/amol112225/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/amol112225/leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/amol112225/leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/amol112225/leetcode/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/amol112225/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/amol112225/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/amol112225/leetcode/tree/master/0242-valid-anagram) |
 | [0368-largest-divisible-subset](https://github.com/amol112225/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0455-assign-cookies](https://github.com/amol112225/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/amol112225/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/amol112225/leetcode/tree/master/0125-valid-palindrome) |
 | [0165-compare-version-numbers](https://github.com/amol112225/leetcode/tree/master/0165-compare-version-numbers) |
 | [0224-basic-calculator](https://github.com/amol112225/leetcode/tree/master/0224-basic-calculator) |
+| [0242-valid-anagram](https://github.com/amol112225/leetcode/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/amol112225/leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/amol112225/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/amol112225/leetcode/tree/master/0344-reverse-string) |
